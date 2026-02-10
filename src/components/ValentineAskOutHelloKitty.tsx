@@ -44,7 +44,7 @@ export default function ValentineAskOutHelloKitty() {
 
           {!opened && (
             <>
-              <h1 style={title}>Hello Beautiful 🎀</h1>
+              <h1 style={title}>Hello Pixie 🎀</h1>
               <p style={text}>
                 I have a special Valentine invitation for you…
               </p>
@@ -67,10 +67,10 @@ export default function ValentineAskOutHelloKitty() {
                 February 13th
               </p>
               <p style={text}>
-                My beautiful, I'd love to take you to an elegant dinner on the evening of February 13th. You are absolutely breathtaking, and I want to celebrate this Valentine's with you.
+                My beautiful lady, I'd love to take you to an elegant dinner on the evening of February 13th. You are absolutely breathtaking, and I want to celebrate this Valentine's with you.
               </p>
               <p style={text}>
-                Please dress elegantly — I'll tell you the location when you say yes.
+                Please dress elegantly — orelse you wont match my stunning self.😉
               </p>
 
               <div style={buttonArea}>
@@ -110,7 +110,7 @@ export default function ValentineAskOutHelloKitty() {
                 transition={{ repeat: Infinity, duration: 3 }}
               />
               <h1 style={title}>It's a Date! 🎉</h1>
-              <p style={text}>February 13th • By the Mekong River</p>
+              <p style={text}>February 13th • By the Mekong , St Regis!</p>
               <p style={text}>You are going to look absolutely stunning, and this night will be unforgettable. 💕✨</p>
               <div style={{ fontSize: 42 }}>🌃💖✨</div>
             </motion.div>
