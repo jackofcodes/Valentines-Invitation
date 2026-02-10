@@ -44,7 +44,7 @@ export default function ValentineAskOutHelloKitty() {
 
           {!opened && (
             <>
-              <h1 style={title}>Hello Pixie 🎀</h1>
+              <h1 style={title}>Hello Pixie (Inshuuuu)🎀</h1>
               <p style={text}>
                 I have a special Valentine invitation for you…
               </p>
